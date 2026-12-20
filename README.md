@@ -1,10 +1,10 @@
 Hi, I'm Noah Tan ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 =====================================================================================================================================
 
-Fullstack AI Developer 🧑‍💻
+AI Systens Enginner 🧑‍💻
 ----------------------------------------------------
 
-💻 Full-Stack & AI Developer with a strong foundation in software engineering and formal education
+💻 AI Developer with a strong foundation in software engineering and formal education
 from Singapore Polytechnic, backed by 5 years of professional experience working in the
 Singapore-based technology industry. Experienced in designing, developing, and deploying end-toend web applications and production-ready AI solutions. Proficient in frontend development,
 backend API engineering, database integration, and Large Language Model (LLM) integration.
