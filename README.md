@@ -149,11 +149,3 @@ Fun Fact: <br>
     </td>
   </tr>
 </table>
-
-
-AI Technologies
-<p align="left"> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="28" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" height="28" alt="LangGraph" /> <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge" height="28" alt="LangSmith" /> <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" height="28" alt="Vertex AI" /> <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white" height="28" alt="Google ADK" /> <img src="https://img.shields.io/badge/RAG-14b8a6?style=for-the-badge" height="28" alt="RAG" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="28" alt="n8n" /> </p> <br>
-
-
-System & Architecture
-<p align="left"> <img src="https://img.shields.io/badge/Microservices-14b8a6?style=for-the-badge" height="28" alt="Microservices" /> <img src="https://img.shields.io/badge/REST_APIs-14b8a6?style=for-the-badge" height="28" alt="REST APIs" /> <img src="https://img.shields.io/badge/WebSockets-14b8a6?style=for-the-badge" height="28" alt="WebSockets" /> </p> <br>
